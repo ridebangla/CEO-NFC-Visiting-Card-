@@ -20,4 +20,4 @@ Ride Bangla Limited is committed to providing a respectful, harassment-free expe
 
 ## Enforcement
 
-Reports of unacceptable behaviour may be sent to **ceo.ridebangla@gmail.com**. All reports will be reviewed and investigated promptly and fairly. The project team will take appropriate action, which may include a warning or removal from the project.
+Reports of unacceptable behaviour may be sent to **info@ridebangla.bd**. All reports will be reviewed and investigated promptly and fairly. The project team will take appropriate action, which may include a warning or removal from the project.
