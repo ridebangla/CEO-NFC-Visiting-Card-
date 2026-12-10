@@ -6,7 +6,7 @@ External contributions are not accepted for this repository. No permission is gr
 
 ## Bugs and Suggestions
 
-If you find a bug or have a suggestion, please contact the Ride Bangla IT Team at **info@ridebangla.bd**.
+If you find a bug or have a suggestion, please contact the Ride Bangla IT Team at **ceo.ridebangla@gmail.com**.
 
 ## Client Projects
 
